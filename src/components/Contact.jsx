@@ -59,7 +59,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="text-sm font-space text-gray-500 uppercase tracking-wider">Email</h4>
-                  <p className="font-medium text-lg text-gray-900 dark:text-white">contact.khushi@example.com</p>
+                  <p className="font-medium text-lg text-gray-900 dark:text-white">khushi27sawalkar@gmail.com</p>
                 </div>
               </div>
             </div>
@@ -81,7 +81,7 @@ const Contact = () => {
                   value={formData.name}
                   onChange={e => setFormData({ ...formData, name: e.target.value })}
                   className="w-full bg-beige-100 dark:bg-dark-bg border border-beige-200 dark:border-white/10 rounded-lg px-4 py-3 text-gray-900 dark:text-white focus:outline-none focus:border-sage-500 dark:focus:border-sage-300 focus:ring-1 focus:ring-sage-500 dark:focus:ring-sage-300 transition-colors"
-                  placeholder="John Doe"
+                  placeholder="Khushi Sawalkar"
                 />
               </div>
               <div>
@@ -92,7 +92,7 @@ const Contact = () => {
                   value={formData.email}
                   onChange={e => setFormData({ ...formData, email: e.target.value })}
                   className="w-full bg-beige-100 dark:bg-dark-bg border border-beige-200 dark:border-white/10 rounded-lg px-4 py-3 text-gray-900 dark:text-white focus:outline-none focus:border-sage-500 dark:focus:border-sage-300 focus:ring-1 focus:ring-sage-500 dark:focus:ring-sage-300 transition-colors"
-                  placeholder="john@example.com"
+                  placeholder="khushi27sawalkar@gmail.com"
                 />
               </div>
               <div>

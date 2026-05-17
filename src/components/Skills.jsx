@@ -27,7 +27,7 @@ const Skills = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold font-space text-gray-900 dark:text-white mb-4">
-            Technical <span className="text-gradient">Arsenal</span>
+            Skills <span className="text-gradient">Arsenal</span>
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-sage-600 to-sage-500 dark:from-sage-500 dark:to-sage-300 mx-auto rounded-full"></div>
         </motion.div>

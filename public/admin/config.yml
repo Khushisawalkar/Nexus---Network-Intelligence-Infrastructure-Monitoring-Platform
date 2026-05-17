@@ -1,0 +1,88 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "personalInfo"
+    label: "Personal Information"
+    files:
+      - file: "src/data/personalInfo.json"
+        label: "Personal Info"
+        name: "personal_info"
+        fields:
+          - { label: "Name", name: "name", widget: "string" }
+          - { label: "Role Headline", name: "roleHeadline", widget: "string" }
+          - { label: "Short Intro", name: "shortIntro", widget: "text" }
+          - { label: "Location", name: "location", widget: "string" }
+          - { label: "Education", name: "education", widget: "object", fields: [
+              { label: "Degree", name: "degree", widget: "string" },
+              { label: "Minor", name: "minor", widget: "string" },
+              { label: "CGPA", name: "cgpa", widget: "string" }
+            ]}
+          - { label: "Stats", name: "stats", widget: "list", fields: [
+              { label: "Label", name: "label", widget: "string" },
+              { label: "Value", name: "value", widget: "string" }
+            ]}
+
+  - name: "skills"
+    label: "Skills & Categories"
+    files:
+      - file: "src/data/skills.json"
+        label: "Skills"
+        name: "skills_file"
+        fields:
+          - label: "Categories"
+            name: "categories"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Skills", name: "skills", widget: "list", field: { label: "Skill", name: "skill", widget: "string" } }
+
+  - name: "projects"
+    label: "Projects"
+    files:
+      - file: "src/data/projects.json"
+        label: "Projects"
+        name: "projects_file"
+        fields:
+          - label: "Projects List"
+            name: "projects"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Tech Stack", name: "techStack", widget: "list", field: { label: "Tech", name: "tech", widget: "string" } }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "GitHub Link", name: "github", widget: "string" }
+              - { label: "Live Demo Link", name: "demo", widget: "string" }
+
+  - name: "achievements"
+    label: "Achievements"
+    files:
+      - file: "src/data/achievements.json"
+        label: "Achievements"
+        name: "achievements_file"
+        fields:
+          - label: "Achievements List"
+            name: "achievements"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Icon", name: "icon", widget: "string", hint: "E.g., dance, trophy, star, medal" }
+
+  - name: "certifications"
+    label: "Certifications"
+    files:
+      - file: "src/data/certifications.json"
+        label: "Certifications"
+        name: "certifications_file"
+        fields:
+          - label: "Certifications List"
+            name: "certifications"
+            widget: "list"
+            field: { label: "Certification Name", name: "certification", widget: "string" }

@@ -1,0 +1,39 @@
+{
+  "achievements": [
+    {
+      "title": "Dance Competition Wins",
+      "description": "Multiple intercollegiate dance competition wins and runner-up positions.",
+      "icon": "dance"
+    },
+    {
+      "title": "Winners at Sympulse and Niverve",
+      "description": "Secured top position at prominent intercollegiate festivals.",
+      "icon": "trophy"
+    },
+    {
+      "title": "IIT Bombay Mood Indigo",
+      "description": "Participated and showcased talent at Asia's largest college cultural festival.",
+      "icon": "star"
+    },
+    {
+      "title": "Winner at Neev SCHMRD",
+      "description": "First place in the cultural showcase.",
+      "icon": "trophy"
+    },
+    {
+      "title": "Runner-up at BVP Bhartiyam",
+      "description": "Secured 2nd place in the intercollegiate dance competition.",
+      "icon": "medal"
+    },
+    {
+      "title": "Winners at Ivy Leagues Finals",
+      "description": "Top performance at the prestigious Ivy Leagues finals.",
+      "icon": "trophy"
+    },
+    {
+      "title": "Persona Finals & Technikala",
+      "description": "2nd runner-up at Persona Finals, 1st runner-up at Technikala.",
+      "icon": "medal"
+    }
+  ]
+}

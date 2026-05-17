@@ -1,0 +1,17 @@
+{
+  "name": "Khushi Sawalkar",
+  "roleHeadline": "Electronics & Telecommunication Engineer | AI & Software Developer | Embedded Systems Enthusiast | Creative Performer",
+  "shortIntro": "Passionate engineering student blending technology, creativity, and innovation through software development, embedded systems, machine learning, and performance arts. I enjoy building impactful projects that combine problem-solving with real-world usability.",
+  "location": "Maharashtra, India",
+  "education": {
+    "degree": "BTech in Electronics & Telecommunications Engineering",
+    "minor": "Minor in Information Technology",
+    "cgpa": "Current CGPA around 8.0"
+  },
+  "stats": [
+    { "label": "Projects Built", "value": "10+" },
+    { "label": "Competitions Won", "value": "5+" },
+    { "label": "Certifications", "value": "3" },
+    { "label": "Technologies", "value": "20+" }
+  ]
+}
